@@ -48,6 +48,11 @@
   },
   "activity": [
     {
+      "type": "WatchEvent",
+      "repo": "BaaRai/ARTEX",
+      "date": "2026-11-24"
+    },
+    {
       "type": "PushEvent",
       "repo": "levets01/SISTEMA_POS_v01",
       "date": "2026-11-20"
@@ -56,11 +61,6 @@
       "type": "PushEvent",
       "repo": "levets01/levets01",
       "date": "2026-11-19"
-    },
-    {
-      "type": "PushEvent",
-      "repo": "levets01/Turno_Office",
-      "date": "2026-11-20"
     }
   ],
   "calendar": {
@@ -430,7 +430,8 @@
       "2026-11-20": 1,
       "2026-11-21": 0,
       "2026-11-22": 0,
-      "2026-11-23": 0
+      "2026-11-23": 0,
+      "2026-11-24": 0
     },
     "total": 454
   }
