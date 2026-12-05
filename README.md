@@ -24,9 +24,8 @@ Estudio Análisis y Desarrollo de Software en el SENA y desarrollo proyectos ful
 <details>
 <summary>Actividad pública reciente</summary>
 
+- 2026-12-03 UTC · Creación ×2 · [levets01/QUANT12](https://github.com/levets01/QUANT12)
 - 2026-12-03 UTC · Envío de cambios · [levets01/QUANT12](https://github.com/levets01/QUANT12)
-- 2026-11-24 UTC · Watch · [BaaRai/ARTEX](https://github.com/BaaRai/ARTEX)
-- 2026-11-20 UTC · Envío de cambios · [levets01/SISTEMA_POS_v01](https://github.com/levets01/SISTEMA_POS_v01)
 
 </details>
 
