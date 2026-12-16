@@ -24,8 +24,8 @@ Estudio Análisis y Desarrollo de Software en el SENA y desarrollo proyectos ful
 <details>
 <summary>Actividad pública reciente</summary>
 
+- 2026-12-15 UTC · Watch · [rokartur/rscode](https://github.com/rokartur/rscode)
 - 2026-12-03 UTC · Creación ×2 · [levets01/QUANT12](https://github.com/levets01/QUANT12)
-- 2026-12-03 UTC · Envío de cambios · [levets01/QUANT12](https://github.com/levets01/QUANT12)
 
 </details>
 
