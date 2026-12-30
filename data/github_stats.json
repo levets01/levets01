@@ -48,6 +48,11 @@
   },
   "activity": [
     {
+      "type": "CreateEvent",
+      "repo": "levets01/sst-copilot",
+      "date": "2026-12-28"
+    },
+    {
       "type": "PushEvent",
       "repo": "levets01/sst-copilot",
       "date": "2026-12-28"
@@ -56,11 +61,6 @@
       "type": "WatchEvent",
       "repo": "rokartur/rscode",
       "date": "2026-12-15"
-    },
-    {
-      "type": "CreateEvent",
-      "repo": "levets01/QUANT12",
-      "date": "2026-12-03"
     }
   ],
   "calendar": {
@@ -431,7 +431,8 @@
       "2026-12-26": 0,
       "2026-12-27": 0,
       "2026-12-28": 1,
-      "2026-12-29": 0
+      "2026-12-29": 0,
+      "2026-12-30": 0
     },
     "total": 460
   }

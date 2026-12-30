@@ -24,9 +24,9 @@ Estudio Análisis y Desarrollo de Software en el SENA y desarrollo proyectos ful
 <details>
 <summary>Actividad pública reciente</summary>
 
+- 2026-12-28 UTC · Creación · [levets01/sst-copilot](https://github.com/levets01/sst-copilot)
 - 2026-12-28 UTC · Envío de cambios · [levets01/sst-copilot](https://github.com/levets01/sst-copilot)
 - 2026-12-15 UTC · Watch · [rokartur/rscode](https://github.com/rokartur/rscode)
-- 2026-12-03 UTC · Creación · [levets01/QUANT12](https://github.com/levets01/QUANT12)
 
 </details>
 
